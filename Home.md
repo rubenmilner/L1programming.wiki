@@ -11,4 +11,14 @@ you play the game by using w,a,s,d, to move around the screen avoiding the falli
 the falling objects will all be different sizes and move at different speeds so that it makes it harder than if they were all moving at the same speed.
 
 
+to make this work i will need these functions,
+playermove
+colorRect
+mainloop
+keyPressed
+keyReleased
+brickdraw
+brickmove
+...
+
 
