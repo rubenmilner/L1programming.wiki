@@ -1,16 +1,31 @@
-game over view
+**game over view**
+you have to dodge the falling objects in oder to get a higher score with the game slowly get hatder as you play 
 
-how it plays
+**how it plays**
+items of random fall from the sky at different speeds and sizes, the longer that you are in for the harder that it gets.
 
-controls
+**controls**
 
-win/loss
+w,a,s,d to move around
 
-planning
+**win/loss**
+loss by getting hit
+win by betting your high score
 
-variables
+**planning**
 
-functions
+**variables**
+playerSize
+playerXpos
+playerYpos
+playerYspeed
+playerXspeed
+
+
+**functions**
+function mainloop()
+
+
 
 
 
