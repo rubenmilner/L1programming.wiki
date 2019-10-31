@@ -1,5 +1,5 @@
 **game over view**
-you have to dodge the falling objects in oder to get a higher score with the game slowly get hatder as you play 
+you have to dodge the falling objects in order to get a higher score with the game slowly get harder as you play 
 
 **how it plays**
 items of random fall from the sky at different speeds and sizes, the longer that you are in for the harder that it gets.
